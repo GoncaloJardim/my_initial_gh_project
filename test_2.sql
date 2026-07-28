@@ -1,0 +1,1 @@
+SELECT * FROM random_table2
